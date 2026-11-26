@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Blog | Muntazir Mehdi{% endblock %}
+{% block logo_name %}logo.webp{% endblock %}
+{% block content %}
+<main>
+
+    <!-- Spacers -->
+    <div class="cs_height_90 cs_height_lg_90"></div>
+    <div class="cs_height_120 cs_height_lg_80"></div>
+    
+    <div id="blog-content-area">
+        {% include 'partials/blog_list.html' %}
+    </div>
+  
+</main>
+{% endblock %}

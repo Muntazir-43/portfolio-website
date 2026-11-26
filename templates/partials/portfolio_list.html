@@ -1,0 +1,172 @@
+{% load static %}
+
+{% if featured_project and pagination.current_page == 1 %}
+<!-- Featured Project Section -->
+<section>
+  <div class="cs_height_120 cs_height_lg_80"></div>
+  <div class="container">
+    <div class="cs_blog cs_style_4">
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+            <a href="{{ featured_project.get_absolute_url }}" class="cs_image_box cs_style_4 cs_radius_10 overflow-hidden">
+              <img class="w-100" src="{% if featured_project.thumbnail %}{{ featured_project.thumbnail.url }}{% else %}{% static 'assets/img/portfolio/p4.jpg' %}{% endif %}" alt="{{ featured_project.title }}">
+            </a>
+          <div class="cs_height_lg_40"></div>
+        </div>
+        <div class="col-lg-6">
+          <div class="cs_pl_50">
+            <span class="cs_blog_meta cs_radius_10 cs_font_16 cs_accent_color">Featured Project</span>
+            <h3 class="cs_blog_title cs_font_36 cs_semi_bold"><a class="cs_accent_color_2_hover" href="{{ featured_project.get_absolute_url }}">{{ featured_project.title }}</a></h3>
+            <p class="cs_blog_text">
+              {{ featured_project.featured_summary }}
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <span class="cs_font_16 cs_medium cs_accent_color_2">{{ featured_project.category.name }}</span>
+              </div>
+              <a href="{{ featured_project.get_absolute_url }}" class="cs_circle_btn cs_style_1 cs_accent_color_2 cs_center rounded-circle">
+                <svg width="11" height="11" viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M1 10L10 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                  <path d="M1 1H10V10" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+                <svg width="11" height="11" viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M1 10L10 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                  <path d="M1 1H10V10" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<!-- Project List Section -->
+<section>
+  <div class="cs_height_115 cs_height_lg_70"></div>
+  <div class="container">
+    <!-- Search Section -->
+    <div class="cs_title_search_wrap">
+      <h3 class="cs_title">{% if pagination.current_page == 1 %}My Projects{% else %}More Projects{% endif %}</h3>
+      <form class="cs_search_form cs_style_1 position-relative overflow-hidden cs_radius_10 cs_white_bg" 
+            hx-get="{% url 'portfolio' %}" 
+            hx-target="#portfolio-content-area" 
+            hx-trigger="keyup changed delay:500ms from:input, change from:input"
+            hx-push-url="true">
+        <input class="form-control h-100 w-100 cs_white_bg" type="search" name="q" placeholder="Search projects..." value="{{ query|default:'' }}">
+        <button type="submit" class="cs_center position-absolute h-100 top-0 end-0">
+          <img src="{% static 'assets/img/icon/search_icon.svg' %}" alt="search">
+        </button>
+      </form>
+    </div>
+    <div class="cs_height_60 cs_height_lg_30"></div>
+    
+    <div class="row">
+      <!-- Sidebar Categories -->
+      <div class="col-lg-3">
+        <div class="cs_category cs_style_1 cs_white_bg cs_radius_10 overflow-hidden">
+          <h4 class="cs_category_title">Categories</h4>
+          <ul class="cs_mp_0">
+            <li class="{% if not category_slug %}active{% endif %}">
+                <a href="{% url 'portfolio' %}" 
+                   hx-get="{% url 'portfolio' %}" 
+                   hx-target="#portfolio-content-area"
+                   hx-push-url="true">All Work</a>
+            </li>
+            {% for category in categories %}
+            <li class="{% if category_slug == category.slug %}active{% endif %}">
+                <a href="?category={{ category.slug }}"
+                   hx-get="?category={{ category.slug }}"
+                   hx-target="#portfolio-content-area"
+                   hx-push-url="true">{{ category.name }}</a>
+            </li>
+            {% endfor %}
+          </ul>
+        </div>
+      </div>
+
+      <!-- Project Grid -->
+      <div class="col-lg-9">
+        <div class="cs_height_lg_40"></div>
+        <div class="row">
+          {% for project in projects %}
+          <div class="col-md-6">
+            <div class="cs_portfolio cs_style_2 cs_radius_20 position-relative">
+              <div class="cs_browser cs_style_1">
+                <div class="cs_btns"><span></span><span></span><span></span></div>
+                <div class="cs_input_filed w-100"></div>
+              </div>
+              <a href="{{ project.get_absolute_url }}" class="cs_portfolio_thumbnail cs_zoom">
+                <img class="cs_zoom_in w-100" src="{% if project.thumbnail %}{{ project.thumbnail.url }}{% else %}{% static 'assets/img/portfolio/p4.jpg' %}{% endif %}" alt="{{ project.title }}" loading="lazy" decoding="async">
+              </a>
+              <div class="cs_portfolio_info w-100 cs_white_color cs_medium position-absolute">
+                <h2 class="cs_font_28 cs_white_color cs_medium mb-0">{{ project.title }}</h2>
+                <a href="{{ project.get_absolute_url }}" class="cs_font_16 cs_white_color_hover d-inline-flex align-items-center cs_gap_15 cs_medium">
+                  <span class="cs_text_btn cs_secondary_font cs_type_1 text-uppercase">View work</span>
+                  <svg width="5" height="9" viewBox="0 0 5 9" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 0L5 4.5L0 9L0 0Z" fill="currentColor"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+          {% empty %}
+          <div class="col-lg-12">
+              <p>No projects found matching your criteria.</p>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+    
+    <!-- Dynamic Pagination -->
+    {% if pagination.total_pages > 1 %}
+    <div class="cs_height_60 cs_height_lg_40"></div>
+    <div class="row">
+      <div class="col-lg-12">
+        <div class="cs_pagenation cs_style_1 cs_center">
+          <ul class="cs_mp_0">
+            {% if pagination.has_previous %}
+            <li class="prev">
+              <a href="?page={{ pagination.previous_page_number }}{% if query %}&q={{ query }}{% endif %}{% if category_slug %}&category={{ category_slug }}{% endif %}"
+                 hx-get="?page={{ pagination.previous_page_number }}{% if query %}&q={{ query }}{% endif %}{% if category_slug %}&category={{ category_slug }}{% endif %}"
+                 hx-target="#portfolio-content-area"
+                 hx-push-url="true">
+                <span><i class="fa-solid fa-angle-left"></i></span>
+              </a>
+            </li>
+            {% endif %}
+            
+            {% for i in pagination.page_range %}
+            <li class="{% if pagination.current_page == i %}active{% endif %}">
+              <a href="?page={{ i }}{% if query %}&q={{ query }}{% endif %}{% if category_slug %}&category={{ category_slug }}{% endif %}"
+                 hx-get="?page={{ i }}{% if query %}&q={{ query }}{% endif %}{% if category_slug %}&category={{ category_slug }}{% endif %}"
+                 hx-target="#portfolio-content-area"
+                 hx-push-url="true">
+                <span>{{ i }}</span>
+              </a>
+            </li>
+            {% endfor %}
+            
+            {% if pagination.has_next %}
+            <li class="next">
+              <a href="?page={{ pagination.next_page_number }}{% if query %}&q={{ query }}{% endif %}{% if category_slug %}&category={{ category_slug }}{% endif %}"
+                 hx-get="?page={{ pagination.next_page_number }}{% if query %}&q={{ query }}{% endif %}{% if category_slug %}&category={{ category_slug }}{% endif %}"
+                 hx-target="#portfolio-content-area"
+                 hx-push-url="true">
+                <span><i class="fa-solid fa-angle-right"></i></span>
+              </a>
+            </li>
+            {% endif %}
+          </ul>
+        </div>
+      </div>
+    </div>
+    {% endif %}
+  </div>
+  <div class="cs_height_150 cs_height_lg_80"></div>
+</section>

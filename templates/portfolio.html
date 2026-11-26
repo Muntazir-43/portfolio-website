@@ -1,0 +1,58 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Portfolio | Muntazir Mehdi{% endblock %}
+{% block logo_name %}logo_w.webp{% endblock %}
+
+{% block extra_css %}
+  <style>
+    /* Styling for the Featured Card to match user's button preference */
+    .cs_blog_info .cs_circle_btn {
+      background-color: transparent;
+      border: 2px solid #cdcbff;
+      transition: all 0.3s ease;
+    }
+    .cs_blog.cs_style_4:hover .cs_circle_btn {
+      border-color: #ff6d5a;
+    }
+    /* Ensure old portfolio cards look good in the new layout */
+    .cs_portfolio.cs_style_2 {
+        margin-bottom: 30px;
+    }
+    .cs_portfolio_thumbnail img {
+        height: 350px;
+        object-fit: cover;
+    }
+    /* Sticky Navbar background match hero section */
+    .cs_site_header.cs_style_1.cs_color_2.cs_gescout_sticky {
+        background-color: #09072D !important;
+    }
+    /* Set navbar toggle icon color to white */
+    .cs_site_header.cs_style_1.cs_color_2 .cs_menu_toggle {
+        color: #fff;
+    }
+  </style>
+{% endblock %}
+
+{% block content %}
+  <!-- Main content inside start-->
+  <main>
+    <!-- Start Hero Section -->
+    <section class="cs_hero cs_style_3 cs_filled_bg cs_center text-center" data-src="{% static 'assets/img/bg/hero_bg_5.svg' %}">
+      <div class="container">
+        <div class="cs_height_45 cs_height_lg_45"></div>
+        <h1 class="cs_hero_title cs_font_92 cs_extra_bold wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.2s"><span class="cs_gradient_text_2">Portfolio</span></h1>
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="{% url 'home' %}">Home</a></li>
+          <li class="breadcrumb-item active">Portfolio</li>
+        </ol>
+      </div>
+    </section>
+    <!-- Start Hero Section -->
+
+    <div id="portfolio-content-area">
+        {% include 'partials/portfolio_list.html' %}
+    </div>
+  </main>
+  <!-- Main content inside end-->
+{% endblock %}

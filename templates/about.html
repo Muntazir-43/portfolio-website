@@ -1,0 +1,347 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}About Me | Muntazir Mehdi{% endblock %}
+{% block content %}
+<main>
+
+    <!-- Start Hero Section -->
+    <section class="cs_hero cs_style_3 cs_filled_bg cs_center text-center" data-src="{% static 'assets/img/bg/hero_bg_4.svg' %}">
+      <div class="container">
+        <div class="cs_height_45 cs_height_lg_45"></div>
+        <h1 class="cs_hero_title cs_font_92 cs_black wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.2s"><span class="cs_gradient_text">About </span><span
+            class="cs_gradient_border_text">Me</span></h1>
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="{% url 'home' %}">Home</a></li>
+          <li class="breadcrumb-item active">About</li>
+        </ol>
+      </div>
+    </section>
+    <!-- Start Hero Section -->
+
+    <!-- Start About Section -->
+    <section class="position-relative">
+      <div class="cs_height_150 cs_height_lg_80"></div>
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <div class="cs_pr_65">
+              <div class="cs_image_box cs_style_3 position-relative">
+                <div class="cs_imagebox_shape_about_2 position-absolute">
+                  <img src="{% static 'assets/img/about_shape_3.svg' %}" alt="">
+                </div>
+                <div class="cs_image_wrap cs_radius_20 overflow-hidden">
+                  <img class="w-100" src="{% static 'assets/img/hero/hero_about_2.webp' %}" alt="about_2_image">
+                </div>
+                <div
+                  class="cs_happy_client position-absolute cs_white_bg d-flex align-items-center cs_radius_20 cs_gap_15">
+                  <p class="mb-0 cs_emoji_text">😍</p>
+                  <div>
+                    <h3 class="mb-0 cs_font_24 cs_semi_bold cs_accent_color">
+                      <span class="odometer" data-count-to="3"></span>+
+                    </h3>
+                    <p class="mb-0 cs_font_16 cs_medium">Happy Clients</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="cs_height_lg_40"></div>
+          </div>
+          <div class="col-lg-6">
+            <div class="cs_about cs_style_1 cs_pl_50">
+              <h3 class="cs_about_title cs_font_48 cs_semi_bold">I <span class="cs_accent_color">Build Software</span>
+                That Solves Real-World Problems</h3>
+              <p class="cs_about_text">I'm a Full-Stack Python &amp; GenAI Developer passionate about creating modern web applications and intelligent AI-powered solutions. I enjoy turning ideas into functional digital products by combining frontend development, backend engineering, and Generative AI. My focus is on writing clean code, solving practical problems, and building reliable applications that deliver meaningful user experiences.</p>
+              <h4 class="cs_about_subtitle cs_font_36 cs_semi_bold">In Summary</h4>
+              <ul class="cs_mp_0 cs_about_summary_list">
+                <li>
+                  <p class="m-0 text-capitalize">Current Location</p>
+                  <h5 class="cs_font_20 m-0 cs_semi_bold">Islamabad, Pakistan</h5>
+                </li>
+                <li>
+                  <p class="m-0 text-capitalize">Education</p>
+                  <h5 class="cs_font_20 m-0 cs_semi_bold">BS Software Engineering</h5>
+                </li>
+                <li>
+                  <p class="m-0 text-capitalize">Professional Focus</p>
+                  <h5 class="cs_font_20 m-0 cs_semi_bold">Full-Stack Development &amp; Generative AI</h5>
+                </li>
+                <li>
+                  <p class="m-0 text-capitalize">Email</p>
+                  <h5 class="cs_font_20 m-0 cs_semi_bold wow fadeInLeft" data-wow-duration="0.8s" data-wow-delay="0.2s"><a href="mailto:muntazir.mehdi.baltistani@gmail.com" class="text-reset">muntazir.mehdi.baltistani@gmail.com</a></h5>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="cs_height_150 cs_height_lg_80"></div>
+    </section>
+    <!-- End About Section -->
+
+    <!-- Start Slill and Education Section -->
+    <section class="cs_100_bg position-relative" data-src="{% static 'assets/img/bg/ed_and_skill_bg.webp' %}">
+      <div class="cs_slill_shape_1 position-absolute">
+        <img src="{% static 'assets/img/skills_shape_1.svg' %}" alt="skill and education ">
+      </div>
+      <div class="cs_height_140 cs_height_lg_80"></div>
+      <div class="container">
+        <div>
+          <div class="d-lg-flex justify-content-between">
+            <div class="cs_section_heading cs_style_1">
+              <h2 class="cs_section_title cs_font_48 cs_semi_bold wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.2s">I'm great in what I do<br> and <span
+                  class="cs_accent_color">I'm loving it</span>
+              </h2>
+            </div>
+            <div class="align-self-end">
+              <div class="cs_height_25 cs_height_lg_25"></div>
+              <a class="cs_portfolio_text_btn d-inline-flex cs_gap_25 align-items-center cs_font_24 cs_accent_color cs_semi_bold"
+                href="{% url 'contact' %}">
+                <span class="cs_text_btn">Hire Me</span>
+                <span class="cs_circle_btn cs_style_1 cs_accent_color cs_center rounded-circle">
+                  <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M1 14L14 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                    <path d="M1 1H14V14" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                  </svg>
+                  <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M1 14L14 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                    <path d="M1 1H14V14" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+          <div class="cs_height_70 cs_height_lg_40"></div>
+        </div>
+        <!-- Education Section -->
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="cs_education_wrap">
+              <h3 class="cs_font_36 mb-0">Education</h3>
+              <div class="cs_height_35 cs_height_lg_20"></div>
+              <div class="cs_iconbox cs_style_3 d-flex align-items-center">
+                <div class="cs_iconbox_icon cs_accent_color_2 cs_filled_bg cs_center"
+                  data-src="{% static 'assets/img/bg/iconbox_bg_3.svg' %}">
+                  <svg width="37" height="32" viewBox="0 0 37 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M25.7148 26.5142C26.5064 26.1679 27.2705 25.762 28.0006 25.2999V30.8571C28.0006 31.1602 27.8802 31.4509 27.6659 31.6653C27.4515 31.8796 27.1608 32 26.8577 32C26.5546 32 26.2639 31.8796 26.0496 31.6653C25.8353 31.4509 25.7148 31.1602 25.7148 30.8571V26.5142ZM17.2719 9.74253C17.1334 10.0126 17.1052 10.3258 17.1932 10.6163C17.2811 10.9068 17.4783 11.1518 17.7433 11.2997L24.4291 14.8569L26.8577 13.5569L18.829 9.2711C18.559 9.13267 18.2457 9.10445 17.9553 9.19239C17.6648 9.28033 17.4198 9.47755 17.2719 9.74253ZM35.9721 9.2711L18.829 0.128104C18.6605 0.0438581 18.4746 0 18.2862 0C18.0977 0 17.9119 0.0438581 17.7433 0.128104L0.600192 9.2711C0.418457 9.37089 0.266872 9.51768 0.161288 9.69611C0.0557045 9.87454 0 10.0781 0 10.2854C0 10.4927 0.0557045 10.6962 0.161288 10.8747C0.266872 11.0531 0.418457 11.1999 0.600192 11.2997L4.00024 13.0997V20.2141C3.99809 20.7046 4.15889 21.182 4.45739 21.5713C5.58598 23.0856 9.9289 27.9999 18.2862 27.9999C20.8397 28.0212 23.3697 27.5104 25.7148 26.4999V15.5426L24.4291 14.8569L18.2862 18.1284L5.68598 11.414L3.57166 10.2854L18.2862 2.44242L33.0007 10.2854L30.8863 11.414L26.8577 13.5569L27.4006 13.8426C27.5938 13.9542 27.7521 14.1174 27.8577 14.314C27.9527 14.4791 28.0021 14.6665 28.0006 14.8569V25.2999C29.5792 24.3068 30.9717 23.0448 32.1149 21.5713C32.4134 21.182 32.5742 20.7046 32.5721 20.2141V13.0997L35.9721 11.2997C36.1539 11.1999 36.3055 11.0531 36.411 10.8747C36.5166 10.6962 36.5723 10.4927 36.5723 10.2854C36.5723 10.0781 36.5166 9.87454 36.411 9.69611C36.3055 9.51768 36.1539 9.37089 35.9721 9.2711Z"
+                      fill="currentColor" />
+                  </svg>
+                </div>
+                <div class="cs_iconbox_info">
+                  <p class="cs_iconbox_text mb-0">University of Azad Jammu &amp; Kashmir, Muzaffarabad</p>
+                  <h3 class="cs_iconbox_title cs_font_24 cs_semi_bold mb-0">BS in Software Engineering (2022 – 2026)</h3>
+                </div>
+              </div>
+              <div class="cs_iconbox cs_style_3 d-flex align-items-center">
+                <div class="cs_iconbox_icon cs_accent_color_2 cs_filled_bg cs_center"
+                  data-src="{% static 'assets/img/bg/iconbox_bg_3.svg' %}">
+                  <svg width="37" height="32" viewBox="0 0 37 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M25.7148 26.5142C26.5064 26.1679 27.2705 25.762 28.0006 25.2999V30.8571C28.0006 31.1602 27.8802 31.4509 27.6659 31.6653C27.4515 31.8796 27.1608 32 26.8577 32C26.5546 32 26.2639 31.8796 26.0496 31.6653C25.8353 31.4509 25.7148 31.1602 25.7148 30.8571V26.5142ZM17.2719 9.74253C17.1334 10.0126 17.1052 10.3258 17.1932 10.6163C17.2811 10.9068 17.4783 11.1518 17.7433 11.2997L24.4291 14.8569L26.8577 13.5569L18.829 9.2711C18.559 9.13267 18.2457 9.10445 17.9553 9.19239C17.6648 9.28033 17.4198 9.47755 17.2719 9.74253ZM35.9721 9.2711L18.829 0.128104C18.6605 0.0438581 18.4746 0 18.2862 0C18.0977 0 17.9119 0.0438581 17.7433 0.128104L0.600192 9.2711C0.418457 9.37089 0.266872 9.51768 0.161288 9.69611C0.0557045 9.87454 0 10.0781 0 10.2854C0 10.4927 0.0557045 10.6962 0.161288 10.8747C0.266872 11.0531 0.418457 11.1999 0.600192 11.2997L4.00024 13.0997V20.2141C3.99809 20.7046 4.15889 21.182 4.45739 21.5713C5.58598 23.0856 9.9289 27.9999 18.2862 27.9999C20.8397 28.0212 23.3697 27.5104 25.7148 26.4999V15.5426L24.4291 14.8569L18.2862 18.1284L5.68598 11.414L3.57166 10.2854L18.2862 2.44242L33.0007 10.2854L30.8863 11.414L26.8577 13.5569L27.4006 13.8426C27.5938 13.9542 27.7521 14.1174 27.8577 14.314C27.9527 14.4791 28.0021 14.6665 28.0006 14.8569V25.2999C29.5792 24.3068 30.9717 23.0448 32.1149 21.5713C32.4134 21.182 32.5742 20.7046 32.5721 20.2141V13.0997L35.9721 11.2997C36.1539 11.1999 36.3055 11.0531 36.411 10.8747C36.5166 10.6962 36.5723 10.4927 36.5723 10.2854C36.5723 10.0781 36.5166 9.87454 36.411 9.69611C36.3055 9.51768 36.1539 9.37089 35.9721 9.2711Z"
+                      fill="currentColor" />
+                  </svg>
+                </div>
+                <div class="cs_iconbox_info">
+                  <p class="cs_iconbox_text mb-0">Public School &amp; College, Skardu</p>
+                  <h3 class="cs_iconbox_title cs_font_24 cs_semi_bold mb-0">Intermediate (FSc Pre-Engineering) (2020 – 2022)</h3>
+                </div>
+              </div>
+              <div class="cs_iconbox cs_style_3 d-flex align-items-center">
+                <div class="cs_iconbox_icon cs_accent_color_2 cs_filled_bg cs_center"
+                  data-src="{% static 'assets/img/bg/iconbox_bg_3.svg' %}">
+                  <svg width="37" height="32" viewBox="0 0 37 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M25.7148 26.5142C26.5064 26.1679 27.2705 25.762 28.0006 25.2999V30.8571C28.0006 31.1602 27.8802 31.4509 27.6659 31.6653C27.4515 31.8796 27.1608 32 26.8577 32C26.5546 32 26.2639 31.8796 26.0496 31.6653C25.8353 31.4509 25.7148 31.1602 25.7148 30.8571V26.5142ZM17.2719 9.74253C17.1334 10.0126 17.1052 10.3258 17.1932 10.6163C17.2811 10.9068 17.4783 11.1518 17.7433 11.2997L24.4291 14.8569L26.8577 13.5569L18.829 9.2711C18.559 9.13267 18.2457 9.10445 17.9553 9.19239C17.6648 9.28033 17.4198 9.47755 17.2719 9.74253ZM35.9721 9.2711L18.829 0.128104C18.6605 0.0438581 18.4746 0 18.2862 0C18.0977 0 17.9119 0.0438581 17.7433 0.128104L0.600192 9.2711C0.418457 9.37089 0.266872 9.51768 0.161288 9.69611C0.0557045 9.87454 0 10.0781 0 10.2854C0 10.4927 0.0557045 10.6962 0.161288 10.8747C0.266872 11.0531 0.418457 11.1999 0.600192 11.2997L4.00024 13.0997V20.2141C3.99809 20.7046 4.15889 21.182 4.45739 21.5713C5.58598 23.0856 9.9289 27.9999 18.2862 27.9999C20.8397 28.0212 23.3697 27.5104 25.7148 26.4999V15.5426L24.4291 14.8569L18.2862 18.1284L5.68598 11.414L3.57166 10.2854L18.2862 2.44242L33.0007 10.2854L30.8863 11.414L26.8577 13.5569L27.4006 13.8426C27.5938 13.9542 27.7521 14.1174 27.8577 14.314C27.9527 14.4791 28.0021 14.6665 28.0006 14.8569V25.2999C29.5792 24.3068 30.9717 23.0448 32.1149 21.5713C32.4134 21.182 32.5742 20.7046 32.5721 20.2141V13.0997L35.9721 11.2997C36.1539 11.1999 36.3055 11.0531 36.411 10.8747C36.5166 10.6962 36.5723 10.4927 36.5723 10.2854C36.5723 10.0781 36.5166 9.87454 36.411 9.69611C36.3055 9.51768 36.1539 9.37089 35.9721 9.2711Z"
+                      fill="currentColor" />
+                  </svg>
+                </div>
+                <div class="cs_iconbox_info">
+                  <p class="cs_iconbox_text mb-0">Al-Qalam Public School, Skardu</p>
+                  <h3 class="cs_iconbox_title cs_font_24 cs_semi_bold mb-0">Matriculation (Science) (2018 – 2020)</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cs_height_80 cs_height_lg_50"></div>
+
+        <!-- Technical Skills Section (Placed Below Education) -->
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="cs_slill_wrap">
+              <h3 class="cs_font_36 mb-0">Technical Skills</h3>
+              <div class="cs_height_35 cs_height_lg_20"></div>
+              <div class="row gy-4">
+                <div class="col-lg-4 col-md-6">
+                  <div class="cs_skill_card cs_white_bg cs_radius_20 p-4 h-100 d-flex flex-column justify-content-center cs_transition_3 cs_transform_up_hover_3" style="border: 1px solid rgba(18, 16, 62, 0.08); box-shadow: 0 4px 20px rgba(0,0,0,0.03);">
+                    <h4 class="cs_font_20 cs_semi_bold mb-2 cs_primary_color">Python &amp; Backend Development</h4>
+                    <p class="mb-0 cs_font_16" style="color: #2b2b38; line-height: 1.6; font-weight: 500;">Python, Django, FastAPI, Node.js, REST APIs</p>
+                  </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                  <div class="cs_skill_card cs_white_bg cs_radius_20 p-4 h-100 d-flex flex-column justify-content-center cs_transition_3 cs_transform_up_hover_3" style="border: 1px solid rgba(18, 16, 62, 0.08); box-shadow: 0 4px 20px rgba(0,0,0,0.03);">
+                    <h4 class="cs_font_20 cs_semi_bold mb-2 cs_primary_color">Frontend Development</h4>
+                    <p class="mb-0 cs_font_16" style="color: #2b2b38; line-height: 1.6; font-weight: 500;">HTML, CSS, JavaScript, Responsive UI</p>
+                  </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                  <div class="cs_skill_card cs_white_bg cs_radius_20 p-4 h-100 d-flex flex-column justify-content-center cs_transition_3 cs_transform_up_hover_3" style="border: 1px solid rgba(18, 16, 62, 0.08); box-shadow: 0 4px 20px rgba(0,0,0,0.03);">
+                    <h4 class="cs_font_20 cs_semi_bold mb-2 cs_primary_color">Generative AI &amp; AI Engineering</h4>
+                    <p class="mb-0 cs_font_16" style="color: #2b2b38; line-height: 1.6; font-weight: 500;">LLMs, Prompt Engineering, AI Chatbots, RAG, AI Agents</p>
+                  </div>
+                </div>
+                <div class="col-lg-6 col-md-6">
+                  <div class="cs_skill_card cs_white_bg cs_radius_20 p-4 h-100 d-flex flex-column justify-content-center cs_transition_3 cs_transform_up_hover_3" style="border: 1px solid rgba(18, 16, 62, 0.08); box-shadow: 0 4px 20px rgba(0,0,0,0.03);">
+                    <h4 class="cs_font_20 cs_semi_bold mb-2 cs_primary_color">Machine Learning &amp; Deep Learning</h4>
+                    <p class="mb-0 cs_font_16" style="color: #2b2b38; line-height: 1.6; font-weight: 500;">Scikit-learn, TensorFlow, PyTorch, Model Evaluation</p>
+                  </div>
+                </div>
+                <div class="col-lg-6 col-md-12">
+                  <div class="cs_skill_card cs_white_bg cs_radius_20 p-4 h-100 d-flex flex-column justify-content-center cs_transition_3 cs_transform_up_hover_3" style="border: 1px solid rgba(18, 16, 62, 0.08); box-shadow: 0 4px 20px rgba(0,0,0,0.03);">
+                    <h4 class="cs_font_20 cs_semi_bold mb-2 cs_primary_color">Databases &amp; Development Tools</h4>
+                    <p class="mb-0 cs_font_16" style="color: #2b2b38; line-height: 1.6; font-weight: 500;">MySQL, MongoDB, Firebase, Git, GitHub</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="cs_height_150 cs_height_lg_80"></div>
+    </section>
+    <!-- End Slill and Education Section -->
+
+    <!-- Start Achievements Section -->
+    <section class="position-relative">
+      <div class="cs_height_145 cs_height_lg_80"></div>
+      <div class="container">
+        <div class="d-md-flex justify-content-between">
+          <div class="cs_section_heading cs_style_1">
+            <p class="cs_section_subtitle cs_accent_color_2 cs_font_16 wow fadeInLeft" data-wow-duration="0.8s" data-wow-delay="0.2s">
+              <span>Achievements</span>
+            </p>
+            <h2 class="cs_section_title cs_font_48 cs_semi_bold">Academic & Professional <br><span class="cs_accent_color_2">Highlights</span>
+            </h2>
+          </div>
+        </div>
+        <div class="cs_height_70 cs_height_lg_40"></div>
+        <div class="row cs_gap_70 gy-4">
+          <div class="col-lg-6">
+            <div class="cs_testimonial cs_style_2 cs_radius_20 cs_white_bg cs_transition_3 cs_transform_up_hover_3 h-100">
+              <div class="cs_testimonial_in">
+                <div class="cs_testimonial_img overflow-hidden">
+                   <img class="h-100 w-100" src="{% static 'assets/img/icon/about_icon_1.svg' %}" alt="Achievement Icon">
+                </div>
+                <div class="cs_testimonial_info">
+                  <span class="cs_accent_color_2 cs_font_14 text-uppercase d-block mb-1 cs_medium">Achievement 01</span>
+                  <h3 class="cs_author_name cs_font_24 cs_semi_bold">Final Year Project</h3>
+                  <p class="cs_testimonial_text">Led the development of Intario AI, an AI-powered interior designing application integrating Flutter, Firebase, and Unity-based AR experiences.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="cs_testimonial cs_style_2 cs_radius_20 cs_white_bg cs_transition_3 cs_transform_up_hover_3 h-100">
+              <div class="cs_testimonial_in">
+                <div class="cs_testimonial_img overflow-hidden">
+                  <img class="h-100 w-100" src="{% static 'assets/img/icon/about_icon_2.svg' %}" alt="Achievement Icon">
+                </div>
+                <div class="cs_testimonial_info">
+                  <span class="cs_accent_color_2 cs_font_14 text-uppercase d-block mb-1 cs_medium">Achievement 02</span>
+                  <h3 class="cs_author_name cs_font_24 cs_semi_bold">AI Internship</h3>
+                  <p class="cs_testimonial_text">Completed a two-month AI internship at AJK IT Board, gaining practical experience in machine learning algorithms, model development, and evaluation.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="cs_testimonial cs_style_2 cs_radius_20 cs_white_bg cs_transition_3 cs_transform_up_hover_3 h-100">
+              <div class="cs_testimonial_in">
+                <div class="cs_testimonial_img overflow-hidden">
+                   <img class="h-100 w-100" src="{% static 'assets/img/icon/about_icon_3.svg' %}" alt="Achievement Icon">
+                </div>
+                <div class="cs_testimonial_info">
+                  <span class="cs_accent_color_2 cs_font_14 text-uppercase d-block mb-1 cs_medium">Achievement 03</span>
+                  <h3 class="cs_author_name cs_font_24 cs_semi_bold">Client Project Delivery</h3>
+                  <p class="cs_testimonial_text">Developed and successfully deployed a full-stack e-commerce application for a client using Node.js and modern web technologies.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="cs_testimonial cs_style_2 cs_radius_20 cs_white_bg cs_transition_3 cs_transform_up_hover_3 h-100">
+              <div class="cs_testimonial_in">
+                <div class="cs_testimonial_img overflow-hidden">
+                  <img class="h-100 w-100" src="{% static 'assets/img/icon/about_icon_1.svg' %}" alt="Achievement Icon">
+                </div>
+                <div class="cs_testimonial_info">
+                  <span class="cs_accent_color_2 cs_font_14 text-uppercase d-block mb-1 cs_medium">Achievement 04</span>
+                  <h3 class="cs_author_name cs_font_24 cs_semi_bold">AI &amp; Machine Learning Projects</h3>
+                  <p class="cs_testimonial_text">Worked on practical machine learning, NLP, and computer vision projects, including predictive modeling and ECG image digitization.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="cs_height_125 cs_height_lg_55"></div>
+    </section>
+    <!-- End Achievements Section -->
+
+    <!-- Start Brand Section -->
+    <section class="cs_filled_bg" data-src="{% static 'assets/img/bg/brands_bg_1.svg' %}">
+      <div class="cs_height_145 cs_height_lg_80"></div>
+      <div class="container">
+        <div class="cs_section_heading cs_style_1 text-center">
+          <p class="cs_section_subtitle cs_center cs_accent_color_2 cs_font_16 wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.2s">
+            <span>Happy Client</span>
+          </p>
+          <h2 class="cs_section_title cs_font_48 cs_semi_bold">I work with <span
+              class="cs_accent_color">happy clients</span>
+          </h2>
+          <div class="cs_height_70 cs_height_lg_40"></div>
+        </div>
+        <div class="cs_brands cs_style_1 cs_type_1">
+          <div class="cs_brand overflow-hidden cs_radius_10 text-center">
+            <div class="cs_brand_logo_wrap cs_center cs_brand_bg_1">
+              <img class="cs_brand_logo" src="{% static 'assets/img/client/c1.svg' %}" alt="">
+            </div>
+            <p class="m-0 cs_white_bg">Border</p>
+          </div>
+          <div class="cs_brand overflow-hidden cs_radius_10 text-center">
+            <div class="cs_brand_logo_wrap cs_center cs_brand_bg_2">
+              <img class="cs_brand_logo" src="{% static 'assets/img/client/c2.svg' %}" alt="">
+            </div>
+            <p class="m-0 cs_white_bg">Rise</p>
+          </div>
+          <div class="cs_brand overflow-hidden cs_radius_10 text-center">
+            <div class="cs_brand_logo_wrap cs_center cs_brand_bg_3">
+              <img class="cs_brand_logo" src="{% static 'assets/img/client/c3.svg' %}" alt="">
+            </div>
+            <p class="m-0 cs_white_bg">eBook</p>
+          </div>
+          <div class="cs_brand overflow-hidden cs_radius_10 text-center">
+            <div class="cs_brand_logo_wrap cs_center cs_brand_bg_4">
+              <img class="cs_brand_logo" src="{% static 'assets/img/client/c4.svg' %}" alt="">
+            </div>
+            <p class="m-0 cs_white_bg">Doctor Plus</p>
+          </div>
+          <div class="cs_brand overflow-hidden cs_radius_10 text-center">
+            <div class="cs_brand_logo_wrap cs_center cs_brand_bg_5">
+              <img class="cs_brand_logo" src="{% static 'assets/img/client/c5.svg' %}" alt="">
+            </div>
+            <p class="m-0 cs_white_bg">Pinpoint</p>
+          </div>
+        </div>
+      </div>
+      <div class="cs_height_150 cs_height_lg_80"></div>
+    </section>
+    <!-- End Brand Section -->
+  
+</main>
+{% endblock %}

@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Page Not Found | Muntazir Mehdi{% endblock %}
+{% block content %}
+<main>
+  <div class="cs_height_120 cs_height_lg_80"></div>
+  <section class="position-relative">
+    <div class="position-absolute cs_not_found_shape_1">
+      <img src="{% static 'assets/img/about_shape_2.svg' %}" alt="">
+    </div>
+    <div class="container">
+      <div class="cs_height_100 cs_height_lg_50"></div>
+      <div class="text-center">
+        <img class="cs_img" src="{% static 'assets/img/not_found_1.svg' %}" alt="errorPageOneImage">
+        <div class="cs_height_40 cs_height_lg_30"></div>
+        <h1 class="cs_title cs_font_48 cs_semi_bold">Sorry! Page <span class="cs_accent_color">not found</span></h1>
+        <p class="cs_font_18">The page you are looking for might have been removed or is temporarily unavailable.</p>
+        <div class="cs_height_30 cs_height_lg_20"></div>
+        <a class="cs_btn cs_style_1" href="{% url 'home' %}"><span>Back To Home</span></a>
+      </div>
+    </div>
+  </section>
+  <div class="cs_height_150 cs_height_lg_80"></div>
+</main>
+{% endblock %}

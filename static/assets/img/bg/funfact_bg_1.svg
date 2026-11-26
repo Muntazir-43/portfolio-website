@@ -1,0 +1,16 @@
+<svg width="1920" height="220" viewBox="0 0 1920 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="-4" width="1928" height="220" fill="#09072D"/>
+<defs>
+<filter id="f0" x="1371" y="-412" width="916" height="916" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feGaussianBlur stdDeviation="112"/>
+</filter>
+<filter id="f1" x="-81" y="-552" width="916" height="916" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feGaussianBlur stdDeviation="112"/>
+</filter>
+<clipPath id="c"><rect x="-4" width="1928" height="220"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<g opacity="0.6" filter="url(#f0)"><circle cx="1829" cy="46" r="234" fill="#342EAD"/></g>
+<g opacity="0.4" filter="url(#f1)"><circle cx="377" cy="-94" r="234" fill="#342EAD"/></g>
+</g>
+</svg>

@@ -1,0 +1,63 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}FAQ | Muntazir Mehdi{% endblock %}
+{% block content %}
+<main>
+
+    <section>
+      <div class="cs_height_90 cs_height_lg_90"></div>
+      <div class="cs_height_145 cs_height_lg_65"></div>
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8 offset-lg-2">
+            <div class="cs_section_heading cs_style_1 text-center">
+              <p class="cs_section_subtitle cs_center cs_accent_color_2 cs_font_16 wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.2s">
+                <span>FAQ’s</span>
+              </p>
+              <h2 class="cs_section_title cs_font_48 cs_semi_bold">Frequently <span class="cs_accent_color">asked questions</span>
+              </h2>
+              <div class="cs_height_20 cs_height_lg_20"></div>
+              <p class="m-0">Find answers to common questions about my development process, <br> technology stack, and availability. </p>
+              <div class="cs_height_40 cs_height_lg_40"></div>
+            </div>
+            <div class="cs_faq_cta text-center cs_white_bg cs_radius_10" style="padding: 40px; border: 1px solid #eee; margin-bottom: 50px;">
+               <h4 class="cs_font_24 cs_semi_bold">Have a different question?</h4>
+               <p>Feel free to reach out directly for a consultation.</p>
+               <div class="cs_height_10"></div>
+               <a href="{% url 'contact' %}" class="cs_btn cs_style_1"><span>Contact Me Now</span></a>
+            </div>
+
+            <div class="cs_faq_wrap">
+              <div class="cs_faq cs_style_1 cs_radius_10">
+                <h4 class="cs_faq_title cs_semi_bold cs_font_20">What technologies do you specialize in?</h4>
+                <p class="cs_faq_text m-0">I specialize in Full-Stack Web Development using Django (Python) and Cross-Platform Mobile Development using Flutter (Dart). I also have experience with REST APIs, PostgreSQL, and integrating AI solutions.</p>
+              </div>
+              <div class="cs_faq cs_style_1 cs_radius_10">
+                <h4 class="cs_faq_title cs_semi_bold cs_font_20">Are you available for freelance projects?</h4>
+                <p class="cs_faq_text m-0">Yes, I am currently open to freelance opportunities and collaborations. Whether you need a web application, a mobile app, or a full-stack solution, feel free to reach out via the contact page.</p>
+              </div>
+              <div class="cs_faq cs_style_1 cs_radius_10">
+                <h4 class="cs_faq_title cs_semi_bold cs_font_20">How long does a typical project take?</h4>
+                <p class="cs_faq_text m-0">The timeline depends on the project's complexity. A simple landing page might take a week, while a complex full-stack web or mobile application can take 4-8 weeks. I prioritize quality and clear communication throughout the process.</p>
+              </div>
+              <div class="cs_faq cs_style_1 cs_radius_10">
+                <h4 class="cs_faq_title cs_semi_bold cs_font_20">Do you provide ongoing support after project completion?</h4>
+                <p class="cs_faq_text m-0">Absolutely. I offer a support period after delivery to fix any bugs and ensure the software runs smoothly. Long-term maintenance and update plans are also available upon request.</p>
+              </div>
+              <div class="cs_faq cs_style_1 cs_radius_10">
+                <h4 class="cs_faq_title cs_semi_bold cs_font_20">Can you integrate AI or Machine Learning into my app?</h4>
+                <p class="cs_faq_text m-0">Yes! I have a strong interest in AI and can integrate features like OpenAI APIs, custom ML models, or data processing pipelines into your Django or Flutter applications.</p>
+              </div>
+              <div class="cs_faq cs_style_1 cs_radius_10">
+                <h4 class="cs_faq_title cs_semi_bold cs_font_20">Where are you based, and can you work remotely?</h4>
+                <p class="cs_faq_text m-0">I am based in Islamabad, Pakistan, and I am fully equipped to work remotely with clients worldwide. I use modern communication tools to ensure seamless collaboration regardless of time zones.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="cs_height_125 cs_height_lg_55"></div>
+    </section>
+  
+</main>
+{% endblock %}
