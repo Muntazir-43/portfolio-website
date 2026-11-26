@@ -52,6 +52,22 @@
 
   <!-- HTMX -->
   <script src="https://unpkg.com/htmx.org@1.9.10"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      document.body.addEventListener('htmx:configRequest', function (event) {
+        event.detail.headers['X-CSRFToken'] = '{{ csrf_token }}';
+      });
+    });
+  </script>
+  <style>
+    .htmx-indicator {
+      display: none;
+    }
+    .htmx-request .htmx-indicator,
+    .htmx-request.htmx-indicator {
+      display: inline-block;
+    }
+  </style>
   <link rel="stylesheet" href="{% static 'assets/css/plugins/bootstrap.min.css' %}">
   <link rel="stylesheet" href="{% static 'assets/css/plugins/fontawesome.min.css' %}">
   <link rel="stylesheet" href="{% static 'assets/css/plugins/odometer-theme-default.css' %}">

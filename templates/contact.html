@@ -117,38 +117,7 @@
             {% endfor %}
             {% endif %}
 
-            <div id="cs_contact_form_parent">
-              <div class="cs_height_5 cs_height_lg_5"></div>
-              <form hx-post="{% url 'contact' %}" hx-target="#cs_contact_form_parent" hx-swap="outerHTML" class="cs_contact_form">
-                {% csrf_token %}
-                {{ form.website }}
-                <div class="row">
-                    <div class="col-lg-6">
-                        {{ form.first_name }}
-                        <div class="cs_height_25 cs_height_lg_25"></div>
-                    </div>
-                    <div class="col-lg-6">
-                        {{ form.last_name }}
-                        <div class="cs_height_25 cs_height_lg_25"></div>
-                    </div>
-                    <div class="col-lg-6">
-                        {{ form.email }}
-                        <div class="cs_height_25 cs_height_lg_25"></div>
-                    </div>
-                    <div class="col-lg-6">
-                        {{ form.budget_range }}
-                        <div class="cs_height_25 cs_height_lg_25"></div>
-                    </div>
-                    <div class="col-lg-12">
-                        {{ form.message }}
-                        <div class="cs_height_25 cs_height_lg_25"></div>
-                    </div>
-                </div>
-                <button type="submit" class="cs_btn cs_style_1 cs_primary_font">
-                  <span>Send Message</span>
-                </button>
-              </form>
-            </div>
+            {% include 'partials/contact_form.html' %}
           </div>
         </div>
       </div>

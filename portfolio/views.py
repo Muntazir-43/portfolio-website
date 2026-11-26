@@ -165,25 +165,23 @@ def contact(request):
         if form.is_valid():
             contact_msg = form.save()
             
-            # Send Email (Configured for console in development)
-            subject = f"New Portfolio Inquiry from {contact_msg.first_name}"
-            message_body = f"Name: {contact_msg.first_name} {contact_msg.last_name}\n" \
-                           f"Email: {contact_msg.email}\n" \
-                           f"Budget: {contact_msg.budget_range}\n\n" \
-                           f"Message:\n{contact_msg.message}"
-            
-            try:
-                # Send from our own authenticated address (Gmail rejects spoofed
-                # senders) and let replies go straight to the visitor.
-                EmailMessage(
-                    subject,
-                    message_body,
-                    settings.DEFAULT_FROM_EMAIL,
-                    [admin[1] for admin in settings.ADMINS],
-                    reply_to=[contact_msg.email],
-                ).send(fail_silently=False)
-            except Exception:
-                logger.exception("Failed to send contact notification email")
+            # Send email only if SMTP credentials are provided
+            if settings.EMAIL_HOST_USER and settings.EMAIL_HOST_PASSWORD:
+                subject = f"New Portfolio Inquiry from {contact_msg.first_name}"
+                message_body = f"Name: {contact_msg.first_name} {contact_msg.last_name}\n" \
+                               f"Email: {contact_msg.email}\n" \
+                               f"Budget: {contact_msg.budget_range}\n\n" \
+                               f"Message:\n{contact_msg.message}"
+                try:
+                    EmailMessage(
+                        subject,
+                        message_body,
+                        settings.DEFAULT_FROM_EMAIL,
+                        [admin[1] for admin in settings.ADMINS],
+                        reply_to=[contact_msg.email],
+                    ).send(fail_silently=True)
+                except Exception:
+                    logger.exception("Failed to send contact notification email")
 
             messages.success(request, "Your message has been sent successfully! I'll get back to you soon.")
             
@@ -191,6 +189,9 @@ def contact(request):
                 return render(request, 'partials/contact_success.html')
                 
             return redirect('contact')
+        else:
+            if request.headers.get('HX-Request'):
+                return render(request, 'partials/contact_form.html', {'form': form})
     else:
         form = ContactForm()
     
