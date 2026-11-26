@@ -1,6 +1,86 @@
 {% extends 'base.html' %}
 {% load static %}
 {% block title %}FAQ | Muntazir Mehdi{% endblock %}
+
+{% block extra_css %}
+<style>
+  .cs_faq_item {
+    border: 1px solid rgba(18, 16, 62, 0.08);
+    transition: all 0.3s ease;
+    overflow: hidden;
+    box-shadow: 0px 2px 8px rgba(18, 16, 62, 0.04);
+  }
+  .cs_faq_item:hover {
+    border-color: rgba(52, 46, 173, 0.3);
+    box-shadow: 0px 4px 15px rgba(52, 46, 173, 0.08);
+  }
+  .cs_faq_item.active {
+    border-color: #342EAD;
+    box-shadow: 0px 6px 20px rgba(52, 46, 173, 0.12);
+  }
+  .cs_accordian_head {
+    padding: 22px 28px;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.25s ease;
+  }
+  .cs_accordian_head:hover {
+    background-color: rgba(246, 245, 255, 0.5);
+  }
+  .cs_accordian_title {
+    color: #181824;
+    transition: color 0.25s ease;
+    padding-right: 15px;
+    line-height: 1.4;
+  }
+  .cs_faq_item.active .cs_accordian_title {
+    color: #342EAD;
+  }
+  .cs_accordian_toggle {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #f4f4f7;
+    color: #4a4a58;
+    flex-shrink: 0;
+    transition: all 0.3s ease;
+  }
+  .cs_faq_item:hover .cs_accordian_toggle {
+    background: #eae9f8;
+    color: #342EAD;
+  }
+  .cs_faq_item.active .cs_accordian_toggle {
+    background: #342EAD;
+    color: #fff;
+    transform: rotate(180deg);
+  }
+  .cs_accordian_body {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease;
+  }
+  .cs_faq_item.active .cs_accordian_body {
+    max-height: 500px;
+  }
+  .cs_accordian_body_in {
+    padding: 0 28px 24px 28px;
+    color: #555566;
+    font-size: 16px;
+    line-height: 1.7;
+    border-top: 1px solid rgba(18, 16, 62, 0.05);
+    padding-top: 16px;
+  }
+  @media (max-width: 767px) {
+    .cs_accordian_head {
+      padding: 18px 20px;
+    }
+    .cs_accordian_body_in {
+      padding: 0 20px 20px 20px;
+    }
+  }
+</style>
+{% endblock %}
+
 {% block content %}
 <main>
 
@@ -28,29 +108,124 @@
             </div>
 
             <div class="cs_faq_wrap">
-              <div class="cs_faq cs_style_1 cs_radius_10">
-                <h4 class="cs_faq_title cs_semi_bold cs_font_20">What technologies do you specialize in?</h4>
-                <p class="cs_faq_text m-0">I specialize in Full-Stack Web Development using Django (Python) and Cross-Platform Mobile Development using Flutter (Dart). I also have experience with REST APIs, PostgreSQL, and integrating AI solutions.</p>
+              <!-- FAQ Item 1 -->
+              <div class="cs_accordian cs_faq_item cs_radius_10 cs_white_bg mb-3 active">
+                <div class="cs_accordian_head d-flex justify-content-between align-items-center" role="button">
+                  <h3 class="cs_accordian_title cs_font_20 cs_semi_bold m-0">1. What technologies do you specialize in?</h3>
+                  <span class="cs_accordian_toggle cs_center">
+                    <i class="fa-solid fa-chevron-down"></i>
+                  </span>
+                </div>
+                <div class="cs_accordian_body">
+                  <div class="cs_accordian_body_in">
+                    <p class="m-0">I specialize in Full-Stack Development using Python, Django, FastAPI, and Node.js, along with frontend technologies. I also work with Generative AI, LLMs, RAG systems, AI agents, REST APIs, and database integration.</p>
+                  </div>
+                </div>
               </div>
-              <div class="cs_faq cs_style_1 cs_radius_10">
-                <h4 class="cs_faq_title cs_semi_bold cs_font_20">Are you available for freelance projects?</h4>
-                <p class="cs_faq_text m-0">Yes, I am currently open to freelance opportunities and collaborations. Whether you need a web application, a mobile app, or a full-stack solution, feel free to reach out via the contact page.</p>
+
+              <!-- FAQ Item 2 -->
+              <div class="cs_accordian cs_faq_item cs_radius_10 cs_white_bg mb-3">
+                <div class="cs_accordian_head d-flex justify-content-between align-items-center" role="button">
+                  <h3 class="cs_accordian_title cs_font_20 cs_semi_bold m-0">2. Are you available for freelance projects?</h3>
+                  <span class="cs_accordian_toggle cs_center">
+                    <i class="fa-solid fa-chevron-down"></i>
+                  </span>
+                </div>
+                <div class="cs_accordian_body">
+                  <div class="cs_accordian_body_in">
+                    <p class="m-0">Yes! I'm open to freelance projects and collaborations. Whether you need a full-stack web application, an AI chatbot, an intelligent agent, or AI integration into an existing product, I'd be happy to discuss your requirements.</p>
+                  </div>
+                </div>
               </div>
-              <div class="cs_faq cs_style_1 cs_radius_10">
-                <h4 class="cs_faq_title cs_semi_bold cs_font_20">How long does a typical project take?</h4>
-                <p class="cs_faq_text m-0">The timeline depends on the project's complexity. A simple landing page might take a week, while a complex full-stack web or mobile application can take 4-8 weeks. I prioritize quality and clear communication throughout the process.</p>
+
+              <!-- FAQ Item 3 -->
+              <div class="cs_accordian cs_faq_item cs_radius_10 cs_white_bg mb-3">
+                <div class="cs_accordian_head d-flex justify-content-between align-items-center" role="button">
+                  <h3 class="cs_accordian_title cs_font_20 cs_semi_bold m-0">3. How long does a typical project take?</h3>
+                  <span class="cs_accordian_toggle cs_center">
+                    <i class="fa-solid fa-chevron-down"></i>
+                  </span>
+                </div>
+                <div class="cs_accordian_body">
+                  <div class="cs_accordian_body_in">
+                    <p class="m-0">Project timelines depend on the scope, complexity, and required features. Simple websites may take a few days, while complex web applications and AI-powered solutions may require several weeks. I prioritize quality, timely delivery, and clear communication.</p>
+                  </div>
+                </div>
               </div>
-              <div class="cs_faq cs_style_1 cs_radius_10">
-                <h4 class="cs_faq_title cs_semi_bold cs_font_20">Do you provide ongoing support after project completion?</h4>
-                <p class="cs_faq_text m-0">Absolutely. I offer a support period after delivery to fix any bugs and ensure the software runs smoothly. Long-term maintenance and update plans are also available upon request.</p>
+
+              <!-- FAQ Item 4 -->
+              <div class="cs_accordian cs_faq_item cs_radius_10 cs_white_bg mb-3">
+                <div class="cs_accordian_head d-flex justify-content-between align-items-center" role="button">
+                  <h3 class="cs_accordian_title cs_font_20 cs_semi_bold m-0">4. Do you provide ongoing support after project completion?</h3>
+                  <span class="cs_accordian_toggle cs_center">
+                    <i class="fa-solid fa-chevron-down"></i>
+                  </span>
+                </div>
+                <div class="cs_accordian_body">
+                  <div class="cs_accordian_body_in">
+                    <p class="m-0">Yes! I can provide post-delivery support, bug fixes, and improvements to ensure your application runs smoothly. Long-term maintenance and feature updates can also be discussed based on your requirements.</p>
+                  </div>
+                </div>
               </div>
-              <div class="cs_faq cs_style_1 cs_radius_10">
-                <h4 class="cs_faq_title cs_semi_bold cs_font_20">Can you integrate AI or Machine Learning into my app?</h4>
-                <p class="cs_faq_text m-0">Yes! I have a strong interest in AI and can integrate features like OpenAI APIs, custom ML models, or data processing pipelines into your Django or Flutter applications.</p>
+
+              <!-- FAQ Item 5 -->
+              <div class="cs_accordian cs_faq_item cs_radius_10 cs_white_bg mb-3">
+                <div class="cs_accordian_head d-flex justify-content-between align-items-center" role="button">
+                  <h3 class="cs_accordian_title cs_font_20 cs_semi_bold m-0">5. Can you integrate AI or Generative AI into my application?</h3>
+                  <span class="cs_accordian_toggle cs_center">
+                    <i class="fa-solid fa-chevron-down"></i>
+                  </span>
+                </div>
+                <div class="cs_accordian_body">
+                  <div class="cs_accordian_body_in">
+                    <p class="m-0">Absolutely! I can integrate AI-powered features such as intelligent chatbots, RAG-based assistants, AI agents, LLM APIs, and automated workflows into web applications and existing software systems.</p>
+                  </div>
+                </div>
               </div>
-              <div class="cs_faq cs_style_1 cs_radius_10">
-                <h4 class="cs_faq_title cs_semi_bold cs_font_20">Where are you based, and can you work remotely?</h4>
-                <p class="cs_faq_text m-0">I am based in Islamabad, Pakistan, and I am fully equipped to work remotely with clients worldwide. I use modern communication tools to ensure seamless collaboration regardless of time zones.</p>
+
+              <!-- FAQ Item 6 -->
+              <div class="cs_accordian cs_faq_item cs_radius_10 cs_white_bg mb-3">
+                <div class="cs_accordian_head d-flex justify-content-between align-items-center" role="button">
+                  <h3 class="cs_accordian_title cs_font_20 cs_semi_bold m-0">6. Can you develop a complete web application from scratch?</h3>
+                  <span class="cs_accordian_toggle cs_center">
+                    <i class="fa-solid fa-chevron-down"></i>
+                  </span>
+                </div>
+                <div class="cs_accordian_body">
+                  <div class="cs_accordian_body_in">
+                    <p class="m-0">Yes! I can handle the entire development process, from frontend design and backend development to database integration, API development, and deployment. I focus on building responsive, scalable, and user-friendly applications.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- FAQ Item 7 -->
+              <div class="cs_accordian cs_faq_item cs_radius_10 cs_white_bg mb-3">
+                <div class="cs_accordian_head d-flex justify-content-between align-items-center" role="button">
+                  <h3 class="cs_accordian_title cs_font_20 cs_semi_bold m-0">7. Can you build custom AI agents and automation systems?</h3>
+                  <span class="cs_accordian_toggle cs_center">
+                    <i class="fa-solid fa-chevron-down"></i>
+                  </span>
+                </div>
+                <div class="cs_accordian_body">
+                  <div class="cs_accordian_body_in">
+                    <p class="m-0">Yes! I can develop AI-powered agents that use LLMs, external APIs, and tools to perform tasks, automate workflows, and solve specific business problems.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- FAQ Item 8 -->
+              <div class="cs_accordian cs_faq_item cs_radius_10 cs_white_bg mb-3">
+                <div class="cs_accordian_head d-flex justify-content-between align-items-center" role="button">
+                  <h3 class="cs_accordian_title cs_font_20 cs_semi_bold m-0">8. Where are you based, and can you work remotely?</h3>
+                  <span class="cs_accordian_toggle cs_center">
+                    <i class="fa-solid fa-chevron-down"></i>
+                  </span>
+                </div>
+                <div class="cs_accordian_body">
+                  <div class="cs_accordian_body_in">
+                    <p class="m-0">I'm based in Islamabad, Pakistan, and available for remote collaboration with clients worldwide. I use modern communication and development tools to ensure smooth collaboration, regular updates, and efficient project delivery.</p>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -60,4 +235,22 @@
     </section>
   
 </main>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const faqItems = document.querySelectorAll('.cs_faq_item');
+    faqItems.forEach(item => {
+      const head = item.querySelector('.cs_accordian_head');
+      head.addEventListener('click', () => {
+        const isActive = item.classList.contains('active');
+        faqItems.forEach(i => i.classList.remove('active'));
+        if (!isActive) {
+          item.classList.add('active');
+        }
+      });
+    });
+  });
+</script>
 {% endblock %}
