@@ -8,26 +8,26 @@
   <meta http-equiv="x-ua-compatible" content="ie=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="Muntazir Mehdi">
-  <meta name="description" content="{% block meta_description %}Muntazir Mehdi is a Full-Stack Django and Flutter Developer based in Islamabad, Pakistan, specializing in building scalable web and mobile applications with modern UI/UX and AI-powered solutions.{% endblock %}">
+  <meta name="description" content="{% block meta_description %}Muntazir Mehdi is a Full-Stack Python & GenAI Developer based in Islamabad, Pakistan, specializing in building scalable web applications, AI chatbots, RAG systems, and intelligent agents.{% endblock %}">
   
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="{{ request.build_absolute_uri }}">
-  <meta property="og:title" content="{% block og_title %}Muntazir Mehdi | Full-Stack Django & Flutter Developer{% endblock %}">
-  <meta property="og:description" content="{% block og_description %}Muntazir Mehdi is a Full-Stack Django and Flutter Developer specializing in building scalable web and mobile applications.{% endblock %}">
+  <meta property="og:title" content="{% block og_title %}Muntazir Mehdi | Full-Stack Python & GenAI Developer{% endblock %}">
+  <meta property="og:description" content="{% block og_description %}Muntazir Mehdi is a Full-Stack Python & GenAI Developer specializing in building scalable web applications and AI-powered solutions.{% endblock %}">
   <meta property="og:image" content="{% static 'assets/img/og-image.png' %}">
 
   <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image">
   <meta property="twitter:url" content="{{ request.build_absolute_uri }}">
-  <meta property="twitter:title" content="{% block twitter_title %}Muntazir Mehdi | Full-Stack Django & Flutter Developer{% endblock %}">
-  <meta property="twitter:description" content="{% block twitter_description %}Muntazir Mehdi is a Full-Stack Django and Flutter Developer specializing in building scalable web and mobile applications.{% endblock %}">
+  <meta property="twitter:title" content="{% block twitter_title %}Muntazir Mehdi | Full-Stack Python & GenAI Developer{% endblock %}">
+  <meta property="twitter:description" content="{% block twitter_description %}Muntazir Mehdi is a Full-Stack Python & GenAI Developer specializing in building scalable web applications and AI-powered solutions.{% endblock %}">
   <meta property="twitter:image" content="{% static 'assets/img/og-image.png' %}">
 
   <!-- Favicon Icon -->
   <link rel="icon" href="{% static 'assets/img/favicon.webp' %}">
   <!-- Site Title -->
-  <title>{% block title %}Muntazir Mehdi | Full-Stack Django & Flutter Developer{% endblock %}</title>
+  <title>{% block title %}Muntazir Mehdi | Full-Stack Python & GenAI Developer{% endblock %}</title>
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
@@ -36,7 +36,7 @@
       "@type": "Person",
       "name": "Muntazir Mehdi",
       "url": "{{ request.build_absolute_uri }}",
-      "jobTitle": "Full-Stack Django & Flutter Developer",
+      "jobTitle": "Full-Stack Python & GenAI Developer",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Islamabad",
@@ -139,5 +139,31 @@
   <script src="{% static 'assets/js/plugins/wow.min.js' %}"></script>
   <script src="{% static 'assets/js/main.js' %}"></script>
   {% block extra_js %}{% endblock %}
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@n8n/chat@2.6.1/dist/style.css">
+  <style>
+    :root {
+      --chat--color--primary: #2563eb;   /* change to your accent colour */
+      --chat--color--secondary: #1e40af;
+      --chat--toggle--background: #2563eb;
+      --chat--header--background: #0f172a;
+      --chat--window--width: 380px;
+    }
+  </style>
+  <script type="module">
+    import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat@2.6.1/dist/chat.bundle.es.js';
+
+    createChat({
+      webhookUrl: 'https://muntu.app.n8n.cloud/webhook/0e1d44d1-b43a-43b6-a49d-5e036bf165b8/chat',
+      showWelcomeScreen: false,
+      initialMessages: ["Hi! I'm Muntazir's portfolio assistant. Ask me about his skills or projects."],
+      i18n: {
+        en: {
+          title: 'Ask about Muntazir',
+          subtitle: "Please don't share private information.",
+          inputPlaceholder: 'Type your question...'
+        }
+      }
+    });
+  </script>
 </body>
 </html>
