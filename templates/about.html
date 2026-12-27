@@ -1,6 +1,39 @@
 {% extends 'base.html' %}
 {% load static %}
-{% block title %}About Me | Muntazir Mehdi{% endblock %}
+{% block title %}About Muntazir Mehdi | Full-Stack Python & GenAI Developer{% endblock %}
+{% block meta_description %}Learn more about Muntazir Mehdi, a Full-Stack Python & GenAI Developer in Islamabad, Pakistan. Explore his BS Software Engineering education, technical skills, and academic and professional highlights.{% endblock %}
+{% block og_title %}About Muntazir Mehdi | Full-Stack Python & GenAI Developer{% endblock %}
+{% block og_description %}Education, technical skills, and project highlights of Muntazir Mehdi, Full-Stack Python & GenAI Developer based in Islamabad, Pakistan.{% endblock %}
+{% block twitter_title %}About Muntazir Mehdi | Full-Stack Python & GenAI Developer{% endblock %}
+{% block twitter_description %}Education, technical skills, and project highlights of Muntazir Mehdi, Full-Stack Python & GenAI Developer based in Islamabad, Pakistan.{% endblock %}
+{% block extra_schema %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": "https://muntazirmehdi.site/about/#profilepage",
+      "url": "https://muntazirmehdi.site/about/",
+      "name": "About Muntazir Mehdi",
+      "mainEntity": {
+        "@id": "https://muntazirmehdi.site/#person"
+      },
+      "isPartOf": {
+        "@id": "https://muntazirmehdi.site/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://muntazirmehdi.site/" },
+        { "@type": "ListItem", "position": 2, "name": "About", "item": "https://muntazirmehdi.site/about/" }
+      ]
+    }
+  ]
+}
+</script>
+{% endblock %}
 {% block content %}
 <main>
 
@@ -30,7 +63,7 @@
                   <img src="{% static 'assets/img/about_shape_3.svg' %}" alt="">
                 </div>
                 <div class="cs_image_wrap cs_radius_20 overflow-hidden">
-                  <img class="w-100" src="{% static 'assets/img/hero/hero_about_2.webp' %}" alt="about_2_image">
+                  <img class="w-100" src="{% static 'assets/img/hero/hero_about_2.webp' %}" alt="Muntazir Mehdi — Full-Stack Python and GenAI Developer" fetchpriority="high" decoding="async">
                 </div>
                 <div
                   class="cs_happy_client position-absolute cs_white_bg d-flex align-items-center cs_radius_20 cs_gap_15">
@@ -48,10 +81,10 @@
           </div>
           <div class="col-lg-6">
             <div class="cs_about cs_style_1 cs_pl_50">
-              <h3 class="cs_about_title cs_font_48 cs_semi_bold">I <span class="cs_accent_color">Build Software</span>
-                That Solves Real-World Problems</h3>
+              <h2 class="cs_about_title cs_font_48 cs_semi_bold">I <span class="cs_accent_color">Build Software</span>
+                That Solves Real-World Problems</h2>
               <p class="cs_about_text">I'm a Full-Stack Python &amp; GenAI Developer passionate about creating modern web applications and intelligent AI-powered solutions. I enjoy turning ideas into functional digital products by combining frontend development, backend engineering, and Generative AI. My focus is on writing clean code, solving practical problems, and building reliable applications that deliver meaningful user experiences.</p>
-              <h4 class="cs_about_subtitle cs_font_36 cs_semi_bold">In Summary</h4>
+              <h3 class="cs_about_subtitle cs_font_36 cs_semi_bold">In Summary</h3>
               <ul class="cs_mp_0 cs_about_summary_list">
                 <li>
                   <p class="m-0 text-capitalize">Current Location</p>
@@ -81,7 +114,7 @@
     <!-- Start Slill and Education Section -->
     <section class="cs_100_bg position-relative" data-src="{% static 'assets/img/bg/ed_and_skill_bg.webp' %}">
       <div class="cs_slill_shape_1 position-absolute">
-        <img src="{% static 'assets/img/skills_shape_1.svg' %}" alt="skill and education ">
+        <img src="{% static 'assets/img/skills_shape_1.svg' %}" alt="" aria-hidden="true">
       </div>
       <div class="cs_height_140 cs_height_lg_80"></div>
       <div class="container">

@@ -1,6 +1,73 @@
 {% extends 'base.html' %}
 {% load static %}
-{% block title %}FAQ | Muntazir Mehdi{% endblock %}
+{% block title %}FAQ | Muntazir Mehdi — Full-Stack Python &amp; GenAI Developer{% endblock %}
+{% block meta_description %}Answers to common questions about Muntazir Mehdi's tech stack (Python, Django, FastAPI, Node.js, GenAI, RAG, AI agents), freelance availability, timelines, and remote collaboration.{% endblock %}
+{% block og_title %}FAQ | Muntazir Mehdi{% endblock %}
+{% block og_description %}Frequently asked questions about working with Muntazir Mehdi on web applications, AI chatbots, RAG systems, and AI agents.{% endblock %}
+{% block twitter_title %}FAQ | Muntazir Mehdi{% endblock %}
+{% block twitter_description %}Frequently asked questions about working with Muntazir Mehdi on web applications, AI chatbots, RAG systems, and AI agents.{% endblock %}
+{% block extra_schema %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "@id": "https://muntazirmehdi.site/faq/#faqpage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What technologies do you specialize in?",
+          "acceptedAnswer": { "@type": "Answer", "text": "I specialize in Full-Stack Development using Python, Django, FastAPI, and Node.js, along with frontend technologies. I also work with Generative AI, LLMs, RAG systems, AI agents, REST APIs, and database integration." }
+        },
+        {
+          "@type": "Question",
+          "name": "Are you available for freelance projects?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes! I'm open to freelance projects and collaborations. Whether you need a full-stack web application, an AI chatbot, an intelligent agent, or AI integration into an existing product, I'd be happy to discuss your requirements." }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does a typical project take?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Project timelines depend on the scope, complexity, and required features. Simple websites may take a few days, while complex web applications and AI-powered solutions may require several weeks. I prioritize quality, timely delivery, and clear communication." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you provide ongoing support after project completion?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes! I can provide post-delivery support, bug fixes, and improvements to ensure your application runs smoothly. Long-term maintenance and feature updates can also be discussed based on your requirements." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you integrate AI or Generative AI into my application?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Absolutely! I can integrate AI-powered features such as intelligent chatbots, RAG-based assistants, AI agents, LLM APIs, and automated workflows into web applications and existing software systems." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you develop a complete web application from scratch?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes! I can handle the entire development process, from frontend design and backend development to database integration, API development, and deployment. I focus on building responsive, scalable, and user-friendly applications." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you build custom AI agents and automation systems?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes! I can develop AI-powered agents that use LLMs, external APIs, and tools to perform tasks, automate workflows, and solve specific business problems." }
+        },
+        {
+          "@type": "Question",
+          "name": "Where are you based, and can you work remotely?",
+          "acceptedAnswer": { "@type": "Answer", "text": "I'm based in Islamabad, Pakistan, and available for remote collaboration with clients worldwide. I use modern communication and development tools to ensure smooth collaboration, regular updates, and efficient project delivery." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://muntazirmehdi.site/" },
+        { "@type": "ListItem", "position": 2, "name": "FAQ", "item": "https://muntazirmehdi.site/faq/" }
+      ]
+    }
+  ]
+}
+</script>
+{% endblock %}
 
 {% block extra_css %}
 <style>
@@ -94,8 +161,8 @@
               <p class="cs_section_subtitle cs_center cs_accent_color_2 cs_font_16 wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.2s">
                 <span>FAQ’s</span>
               </p>
-              <h2 class="cs_section_title cs_font_48 cs_semi_bold">Frequently <span class="cs_accent_color">asked questions</span>
-              </h2>
+              <h1 class="cs_section_title cs_font_48 cs_semi_bold">Frequently <span class="cs_accent_color">asked questions</span>
+              </h1>
               <div class="cs_height_20 cs_height_lg_20"></div>
               <p class="m-0">Find answers to common questions about my development process, <br> technology stack, and availability. </p>
               <div class="cs_height_40 cs_height_lg_40"></div>

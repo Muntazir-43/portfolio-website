@@ -1,7 +1,36 @@
 {% extends 'base.html' %}
 {% load static %}
 
-{% block title %}Portfolio | Muntazir Mehdi{% endblock %}
+{% block title %}Portfolio | Muntazir Mehdi — Web &amp; AI Projects{% endblock %}
+{% block meta_description %}Explore full-stack web development, AI chatbot, RAG, AI agent, and mobile application projects built by Muntazir Mehdi.{% endblock %}
+{% block og_title %}Portfolio | Muntazir Mehdi — Web &amp; AI Projects{% endblock %}
+{% block og_description %}Selected full-stack web, AI chatbot, and mobile app engineering projects by Muntazir Mehdi.{% endblock %}
+{% block twitter_title %}Portfolio | Muntazir Mehdi — Web &amp; AI Projects{% endblock %}
+{% block twitter_description %}Selected full-stack web, AI chatbot, and mobile app engineering projects by Muntazir Mehdi.{% endblock %}
+{% block extra_schema %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://muntazirmehdi.site/portfolio/#collection",
+      "url": "https://muntazirmehdi.site/portfolio/",
+      "name": "Muntazir Mehdi Portfolio",
+      "author": { "@id": "https://muntazirmehdi.site/#person" },
+      "isPartOf": { "@id": "https://muntazirmehdi.site/#website" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://muntazirmehdi.site/" },
+        { "@type": "ListItem", "position": 2, "name": "Portfolio", "item": "https://muntazirmehdi.site/portfolio/" }
+      ]
+    }
+  ]
+}
+</script>
+{% endblock %}
 {% block logo_name %}logo_w.webp{% endblock %}
 
 {% block extra_css %}

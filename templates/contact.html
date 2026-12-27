@@ -1,6 +1,35 @@
 {% extends 'base.html' %}
 {% load static %}
-{% block title %}Contact | Muntazir Mehdi{% endblock %}
+{% block title %}Contact Muntazir Mehdi | Hire a Python &amp; GenAI Developer{% endblock %}
+{% block meta_description %}Get in touch with Muntazir Mehdi for freelance full-stack web development, AI chatbots, RAG systems, and AI agent projects. Based in Islamabad, Pakistan, working remotely worldwide.{% endblock %}
+{% block og_title %}Contact Muntazir Mehdi{% endblock %}
+{% block og_description %}Reach out to Muntazir Mehdi for web development and Generative AI projects or collaborations.{% endblock %}
+{% block twitter_title %}Contact Muntazir Mehdi{% endblock %}
+{% block twitter_description %}Reach out to Muntazir Mehdi for web development and Generative AI projects or collaborations.{% endblock %}
+{% block extra_schema %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ContactPage",
+      "@id": "https://muntazirmehdi.site/contact/#contactpage",
+      "url": "https://muntazirmehdi.site/contact/",
+      "name": "Contact Muntazir Mehdi",
+      "mainEntity": { "@id": "https://muntazirmehdi.site/#person" },
+      "isPartOf": { "@id": "https://muntazirmehdi.site/#website" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://muntazirmehdi.site/" },
+        { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://muntazirmehdi.site/contact/" }
+      ]
+    }
+  ]
+}
+</script>
+{% endblock %}
 {% block logo_name %}logo_w.webp{% endblock %}
 
 {% block extra_css %}
@@ -49,7 +78,7 @@
                 </div>
                 <div class="cs_iconbox_info">
                   <h4 class="cs_iconbox_title cs_font_24 cs_semi_bold">My Articles</h4>
-                  <p class="cs_iconbox_text">Insights into Django & Flutter</p>
+                  <p class="cs_iconbox_text">Insights into Python, Django &amp; GenAI</p>
                   <a class="cs_accent_color_2 cs_accent_color_hover cs_text_btn" href="{% url 'blog' %}">Read Articles</a>
                 </div>
               </div>

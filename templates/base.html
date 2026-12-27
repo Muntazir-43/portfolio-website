@@ -8,50 +8,96 @@
   <meta http-equiv="x-ua-compatible" content="ie=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="Muntazir Mehdi">
+  <meta name="robots" content="{% block robots %}index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1{% endblock %}">
   <meta name="description" content="{% block meta_description %}Muntazir Mehdi is a Full-Stack Python & GenAI Developer based in Islamabad, Pakistan, specializing in building scalable web applications, AI chatbots, RAG systems, and intelligent agents.{% endblock %}">
-  
+  <link rel="canonical" href="{% block canonical %}{{ request.scheme }}://{{ request.get_host }}{{ request.path }}{% endblock %}">
+
   <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="{{ request.build_absolute_uri }}">
+  <meta property="og:site_name" content="Muntazir Mehdi">
+  <meta property="og:type" content="{% block og_type %}website{% endblock %}">
+  <meta property="og:url" content="{% block og_url %}{{ request.scheme }}://{{ request.get_host }}{{ request.path }}{% endblock %}">
   <meta property="og:title" content="{% block og_title %}Muntazir Mehdi | Full-Stack Python & GenAI Developer{% endblock %}">
   <meta property="og:description" content="{% block og_description %}Muntazir Mehdi is a Full-Stack Python & GenAI Developer specializing in building scalable web applications and AI-powered solutions.{% endblock %}">
-  <meta property="og:image" content="{% static 'assets/img/og-image.png' %}">
+  <meta property="og:image" content="{% block og_image %}{{ request.scheme }}://{{ request.get_host }}{% static 'assets/img/hero_image.webp' %}{% endblock %}">
 
   <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:url" content="{{ request.build_absolute_uri }}">
+  <meta property="twitter:url" content="{% block twitter_url %}{{ request.scheme }}://{{ request.get_host }}{{ request.path }}{% endblock %}">
   <meta property="twitter:title" content="{% block twitter_title %}Muntazir Mehdi | Full-Stack Python & GenAI Developer{% endblock %}">
   <meta property="twitter:description" content="{% block twitter_description %}Muntazir Mehdi is a Full-Stack Python & GenAI Developer specializing in building scalable web applications and AI-powered solutions.{% endblock %}">
-  <meta property="twitter:image" content="{% static 'assets/img/og-image.png' %}">
+  <meta property="twitter:image" content="{% block twitter_image %}{{ request.scheme }}://{{ request.get_host }}{% static 'assets/img/hero_image.webp' %}{% endblock %}">
 
   <!-- Favicon Icon -->
   <link rel="icon" href="{% static 'assets/img/favicon.webp' %}">
   <!-- Site Title -->
   <title>{% block title %}Muntazir Mehdi | Full-Stack Python & GenAI Developer{% endblock %}</title>
 
-  <!-- JSON-LD Structured Data -->
+  <!-- JSON-LD Structured Data: Person & WebSite Entity Graph -->
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Muntazir Mehdi",
-      "url": "{{ request.build_absolute_uri }}",
-      "jobTitle": "Full-Stack Python & GenAI Developer",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Islamabad",
-        "addressCountry": "Pakistan"
-      },
-      "sameAs": [
-        "https://github.com/Muntazir-43",
-        "https://www.linkedin.com/in/-muntazir-mehdi",
-        "https://x.com/engr_muntazir_"
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://muntazirmehdi.site/#person",
+          "name": "Muntazir Mehdi",
+          "url": "https://muntazirmehdi.site/",
+          "image": "https://muntazirmehdi.site{% static 'assets/img/hero_image.webp' %}",
+          "email": "mailto:muntazir.mehdi.baltistani@gmail.com",
+          "jobTitle": "Full-Stack Python & GenAI Developer",
+          "description": "Full-Stack Python & GenAI Developer based in Islamabad, Pakistan, building scalable web applications, AI chatbots, RAG systems, and intelligent agents.",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Islamabad",
+            "addressCountry": "Pakistan"
+          },
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "University of Azad Jammu & Kashmir, Muzaffarabad"
+          },
+          "knowsAbout": [
+            "Python",
+            "Django",
+            "FastAPI",
+            "Node.js",
+            "REST APIs",
+            "Generative AI",
+            "Large Language Models (LLMs)",
+            "Retrieval-Augmented Generation (RAG)",
+            "AI Chatbots",
+            "AI Agents",
+            "Machine Learning",
+            "Deep Learning",
+            "Flutter"
+          ],
+          "sameAs": [
+            "https://github.com/Muntazir-43",
+            "https://www.linkedin.com/in/-muntazir-mehdi",
+            "https://x.com/engr_muntazir_",
+            "https://www.facebook.com/muntu.43"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://muntazirmehdi.site/#website",
+          "url": "https://muntazirmehdi.site/",
+          "name": "Muntazir Mehdi",
+          "description": "Official portfolio and technical blog of Muntazir Mehdi, Full-Stack Python & GenAI Developer.",
+          "publisher": {
+            "@id": "https://muntazirmehdi.site/#person"
+          },
+          "inLanguage": "en"
+        }
       ]
     }
   </script>
+  {% block extra_schema %}{% endblock %}
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://unpkg.com" crossorigin>
 
   <!-- HTMX -->
-  <script src="https://unpkg.com/htmx.org@1.9.10"></script>
+  <script src="https://unpkg.com/htmx.org@1.9.10" defer></script>
   <script>
     document.addEventListener('DOMContentLoaded', function () {
       document.body.addEventListener('htmx:configRequest', function (event) {
@@ -89,8 +135,8 @@
       <div class="container">
         <div class="cs_main_header_in">
           <div class="cs_main_header_left">
-            <a class="cs_site_branding" href="{% url 'home' %}">
-              <img src="{% static 'assets/img/' %}{% block logo_name %}logo.webp{% endblock %}" alt="Logo">
+            <a class="cs_site_branding" href="{% url 'home' %}" aria-label="Muntazir Mehdi Home">
+              <img src="{% static 'assets/img/' %}{% block logo_name %}logo.webp{% endblock %}" alt="Muntazir Mehdi Logo">
             </a>
             </div>
             <div class="cs_main_header_center">
@@ -126,7 +172,14 @@
         <h2 class="cs_font_92 cs_gradient_text_2 cs_semi_bold">Have a project?</h2>
         <a href="{% url 'contact' %}" class="cs_btn cs_style_1 cs_primary_font"><span>Let's Talk</span></a>
       </div>
-      <div class="cs_copyright">© 2026 <a href="#">Muntazir Mehdi</a>. All rights reserved</div>
+      <div class="cs_copyright">© 2026 <a href="{% url 'about' %}">Muntazir Mehdi</a>. All rights reserved</div>
+      <nav aria-label="Footer navigation" class="text-center mt-2">
+        <a href="{% url 'about' %}" class="mx-2 text-decoration-none">About</a>
+        <a href="{% url 'portfolio' %}" class="mx-2 text-decoration-none">Portfolio</a>
+        <a href="{% url 'blog' %}" class="mx-2 text-decoration-none">Blog</a>
+        <a href="{% url 'faq' %}" class="mx-2 text-decoration-none">FAQ</a>
+        <a href="{% url 'contact' %}" class="mx-2 text-decoration-none">Contact</a>
+      </nav>
     </div>
   </footer>
   <!-- End Footer -->

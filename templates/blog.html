@@ -1,6 +1,35 @@
 {% extends 'base.html' %}
 {% load static %}
-{% block title %}Blog | Muntazir Mehdi{% endblock %}
+{% block title %}Blog | Muntazir Mehdi — Python, Web Dev &amp; GenAI Articles{% endblock %}
+{% block meta_description %}Technical articles and tutorials by Muntazir Mehdi on Python, full-stack web development, Retrieval-Augmented Generation (RAG), AI chatbots, and AI agents.{% endblock %}
+{% block og_title %}Blog | Muntazir Mehdi — Python, Web Dev &amp; GenAI Articles{% endblock %}
+{% block og_description %}Read technical articles by Muntazir Mehdi on Python, web development, RAG, and AI agents.{% endblock %}
+{% block twitter_title %}Blog | Muntazir Mehdi — Python, Web Dev &amp; GenAI Articles{% endblock %}
+{% block twitter_description %}Read technical articles by Muntazir Mehdi on Python, web development, RAG, and AI agents.{% endblock %}
+{% block extra_schema %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Blog",
+      "@id": "https://muntazirmehdi.site/blog/#blog",
+      "url": "https://muntazirmehdi.site/blog/",
+      "name": "Muntazir Mehdi Technical Blog",
+      "author": { "@id": "https://muntazirmehdi.site/#person" },
+      "isPartOf": { "@id": "https://muntazirmehdi.site/#website" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://muntazirmehdi.site/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://muntazirmehdi.site/blog/" }
+      ]
+    }
+  ]
+}
+</script>
+{% endblock %}
 {% block logo_name %}logo.webp{% endblock %}
 {% block content %}
 <main>
@@ -8,7 +37,13 @@
     <!-- Spacers -->
     <div class="cs_height_90 cs_height_lg_90"></div>
     <div class="cs_height_120 cs_height_lg_80"></div>
-    
+    <div class="container mb-4">
+      <div class="cs_section_heading cs_style_1 text-center">
+        <h1 class="cs_section_title cs_font_48 cs_semi_bold">Technical <span class="cs_accent_color">Blog</span></h1>
+        <p class="m-0">Articles on Python, Full-Stack Web Development, RAG systems, and AI Agents.</p>
+      </div>
+    </div>
+
     <div id="blog-content-area">
         {% include 'partials/blog_list.html' %}
     </div>
